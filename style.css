@@ -126,3 +126,14 @@
 .camp-noimg .camp-body { padding-top: 22px; }
 .camp-noimg h3 { font-size: 22px; }
 @media (max-width: 520px) { .camp-tabs { display: flex; } .camp-tabs button { flex: 1 1 auto; padding: 10px 8px; font-size: 13px; } }
+.camp-share { display: flex; flex-wrap: wrap; gap: 8px; padding-top: 12px; border-top: 1px solid var(--line); }
+.camp-share-btn { display: inline-flex; align-items: center; gap: 6px; background: var(--bg); border: 1px solid var(--line); color: var(--ink); border-radius: 8px; padding: 8px 12px; font-size: 13px; font-weight: 600; line-height: 1; }
+.camp-share-btn:hover { border-color: var(--red); color: var(--red); }
+.camp-share-btn svg { width: 15px; height: 15px; flex-shrink: 0; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.camp-share-btn svg[fill="currentColor"] { fill: #1DA851; stroke: none; }
+.camp-share-btn.ok { background: #E7F6EC; border-color: #1DA851; color: #137a3a; }
+.camp-perfil-share { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: -6px 0 18px; font-size: 13.5px; color: var(--ink-soft); }
+.camp-perfil-share span { margin-right: 4px; }
+.camp-card { scroll-margin-top: 90px; }
+.camp-destaque { box-shadow: 0 0 0 3px var(--red), var(--shadow-hover); }
+@media (max-width: 520px) { .camp-share-btn { flex: 1 1 auto; justify-content: center; } }
