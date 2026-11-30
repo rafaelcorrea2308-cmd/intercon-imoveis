@@ -1,0 +1,49 @@
+name: Build campanhas.json
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - 'content/campanhas/**'
+      - 'scripts/build-campanhas.js'
+      - '.github/workflows/build-campanhas.yml'
+  workflow_dispatch: {}
+
+concurrency:
+  group: build-campanhas
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v5
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v5
+        with:
+          node-version: '22'
+
+      - name: Build campanhas.json
+        run: node scripts/build-campanhas.js
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add campanhas.json
+          if git diff --cached --quiet; then
+            echo "Nada mudou em campanhas.json"
+            exit 0
+          fi
+          git commit -m "Auto-build campanhas.json from content/campanhas"
+          for i in 1 2 3 4 5; do
+            git pull --rebase origin main && git push origin HEAD:main && break
+            echo "Push falhou, tentando de novo ($i)..."
+            sleep 3
+          done
