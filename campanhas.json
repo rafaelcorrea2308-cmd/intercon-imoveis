@@ -64,16 +64,5 @@
     "mensagem_whatsapp": "Olá! Sou advogado(a), vi no site o anúncio para advogados e preciso de suporte técnico.",
     "botao": "Falar com o engenheiro",
     "ordem": 1
-  },
-  {
-    "id": "serviços-advogados",
-    "titulo": "SERVIÇOS ADVOGADOS",
-    "publico": "Advogados",
-    "servico": "Todos os serviços",
-    "imagem": "assets/campanhas/0001-advogados.jpg",
-    "texto": "SERVIÇOS IMOBILIÁRIOS - REGULARIZAÇÃO, CONDOMINIOS, AVALIAÇÃO E OUTROS",
-    "mensagem_whatsapp": "",
-    "botao": "Falar no WhatsApp",
-    "ordem": 10
   }
 ]
