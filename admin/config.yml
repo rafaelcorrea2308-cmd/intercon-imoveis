@@ -93,3 +93,39 @@ collections:
         summary: "{{fields.src}}"
       - { label: "Endereço completo (rua, número, bairro, cidade)", name: "endereco", widget: "string", required: false, hint: "Digite o endereço completo. O mapa é gerado automaticamente." }
       - { label: "WhatsApp (com DDI 55 + DDD, só números) — Obrigatório", name: "whatsapp", widget: "string" }
+
+  - name: "campanhas"
+    label: "Campanhas (posts de serviços)"
+    label_singular: "Campanha"
+    description: "Posts de divulgação dos serviços (Habite-se, condomínio, Reforme & Alugue, advogados...). Aparecem na página Imóvel Legal, separados por público. Desmarque \"Ativo\" para tirar do site sem apagar."
+    folder: "content/campanhas"
+    create: true
+    delete: true
+    extension: "json"
+    format: "json"
+    slug: "{{slug}}"
+    identifier_field: "titulo"
+    media_folder: "/assets/campanhas"
+    public_folder: "assets/campanhas"
+    summary: "[{{ativo | ternary('✓','✕')}}] {{publico}} — {{servico}} — {{titulo}}"
+    sortable_fields: ["ordem", "titulo", "publico"]
+    view_groups:
+      - { label: "Público", field: "publico" }
+    fields:
+      - { label: "Ativo (aparece no site)", name: "ativo", widget: "boolean", default: true }
+      - { label: "Título — Obrigatório", name: "titulo", widget: "string", hint: "Ex.: Reforme seu apartamento em até 12x" }
+      - label: "Público — Obrigatório"
+        name: "publico"
+        widget: "select"
+        options: ["Proprietários", "Corretores", "Advogados"]
+        default: "Proprietários"
+      - label: "Serviço — Obrigatório"
+        name: "servico"
+        widget: "select"
+        options: ["Regularização / Habite-se", "Condomínio e incorporação", "Reforme & Alugue", "Avaliação de imóveis", "Todos os serviços"]
+        default: "Regularização / Habite-se"
+      - { label: "Imagem do post (PNG ou JPG baixado do Canva)", name: "imagem", widget: "image", required: false, choose_url: false, hint: "Opcional. Sem imagem, o site mostra um cartão só com o texto." }
+      - { label: "Texto — Obrigatório", name: "texto", widget: "text", hint: "Mesmo texto do item do catálogo do WhatsApp." }
+      - { label: "Mensagem que chega no WhatsApp", name: "mensagem_whatsapp", widget: "string", required: false, hint: "Texto que o cliente já envia pronto ao clicar. Ex.: Olá! Vi no site o anúncio Reforme & Alugue. Ajuda a saber de onde veio o contato." }
+      - { label: "Texto do botão", name: "botao", widget: "string", required: false, default: "Falar no WhatsApp" }
+      - { label: "Ordem (menor aparece primeiro)", name: "ordem", widget: "number", value_type: "int", default: 10, min: 0, required: false }

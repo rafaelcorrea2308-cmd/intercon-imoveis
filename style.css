@@ -103,3 +103,26 @@
 .soon-card h3 { font-size: 18px; }
 .soon-card p { margin: 0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.55; }
 @media (max-width: 860px) { .soon-grid { grid-template-columns: 1fr; } }
+
+/* ---------- Imóvel Legal: 4 atalhos, Reforme & Alugue e Campanhas ---------- */
+.svc-jump.svc-jump-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+@media (max-width: 860px) { .svc-jump.svc-jump-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 520px) { .svc-jump.svc-jump-4 { grid-template-columns: 1fr; } }
+.svc-note { margin: 0; font-size: 12.5px; color: #CFC8C8; line-height: 1.45; }
+.camp-tabs { display: inline-flex; flex-wrap: wrap; gap: 4px; background: var(--surface); border: 1px solid var(--line); border-radius: 999px; padding: 4px; margin-bottom: 20px; }
+.camp-tabs button { border: none; background: transparent; color: var(--ink-soft); font-weight: 700; font-size: 14px; padding: 10px 20px; border-radius: 999px; }
+.camp-tabs button:hover { color: var(--red); }
+.camp-tabs button.active { background: var(--red); color: #fff; box-shadow: 0 4px 12px rgba(200,27,46,0.28); }
+.camp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; }
+.camp-card { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow); overflow: hidden; display: flex; flex-direction: column; }
+.camp-img { aspect-ratio: 3 / 4; background: #26262B; }
+.camp-img img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.camp-body { padding: 18px 20px 20px; display: flex; flex-direction: column; gap: 10px; flex: 1; }
+.camp-pill { align-self: flex-start; font-size: 11px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #9C6A16; background: #FBF3E3; padding: 4px 10px; border-radius: 999px; }
+.camp-body h3 { font-size: 19px; line-height: 1.25; }
+.camp-body p { margin: 0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.55; }
+.camp-body .btn-lg { margin-top: auto; justify-content: center; font-size: 14.5px; padding: 13px 18px; }
+.camp-noimg { border-top: 5px solid var(--red); }
+.camp-noimg .camp-body { padding-top: 22px; }
+.camp-noimg h3 { font-size: 22px; }
+@media (max-width: 520px) { .camp-tabs { display: flex; } .camp-tabs button { flex: 1 1 auto; padding: 10px 8px; font-size: 13px; } }

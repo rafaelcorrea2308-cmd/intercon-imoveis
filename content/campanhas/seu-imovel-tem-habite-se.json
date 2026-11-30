@@ -1,0 +1,11 @@
+{
+  "ativo": true,
+  "titulo": "Seu imóvel tem Habite-se?",
+  "publico": "Proprietários",
+  "servico": "Regularização / Habite-se",
+  "imagem": "",
+  "texto": "Imóvel sem Habite-se não vende com financiamento e perde valor. A InterCon cuida de tudo: Habite-se na Prefeitura, CND do INSS na Receita Federal, averbação da construção, retificação e desmembramento.",
+  "mensagem_whatsapp": "Olá! Vi no site o anúncio do Habite-se e quero regularizar meu imóvel.",
+  "botao": "Quero regularizar",
+  "ordem": 2
+}

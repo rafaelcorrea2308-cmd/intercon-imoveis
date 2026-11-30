@@ -1,0 +1,68 @@
+[
+  {
+    "id": "reforme-alugue-12x",
+    "titulo": "Reforme seu apartamento em até 12x — e quem paga é o aluguel",
+    "publico": "Proprietários",
+    "servico": "Reforme & Alugue",
+    "imagem": "",
+    "texto": "Apartamento parado custa caro. A InterCon faz a reforma e os reparos necessários para alugar, encontra o inquilino e administra a locação. A reforma pode ser parcelada em até 12x, descontada do próprio aluguel. *Condição para imóveis sob administração da InterCon.",
+    "mensagem_whatsapp": "Olá! Vi no site o anúncio Reforme & Alugue e quero saber mais.",
+    "botao": "Quero reformar e alugar",
+    "ordem": 1
+  },
+  {
+    "id": "seu-imovel-tem-habite-se",
+    "titulo": "Seu imóvel tem Habite-se?",
+    "publico": "Proprietários",
+    "servico": "Regularização / Habite-se",
+    "imagem": "",
+    "texto": "Imóvel sem Habite-se não vende com financiamento e perde valor. A InterCon cuida de tudo: Habite-se na Prefeitura, CND do INSS na Receita Federal, averbação da construção, retificação e desmembramento.",
+    "mensagem_whatsapp": "Olá! Vi no site o anúncio do Habite-se e quero regularizar meu imóvel.",
+    "botao": "Quero regularizar",
+    "ordem": 2
+  },
+  {
+    "id": "duas-casas-mesmo-terreno",
+    "titulo": "Duas ou mais casas no mesmo terreno?",
+    "publico": "Proprietários",
+    "servico": "Condomínio e incorporação",
+    "imagem": "",
+    "texto": "Cada casa pode ter a sua própria matrícula, com Habite-se, para vender ou financiar separadamente. Fazemos a instituição do condomínio completa, do projeto ao Cartório.",
+    "mensagem_whatsapp": "Olá! Vi no site o anúncio de casas no mesmo terreno e quero separar as matrículas.",
+    "botao": "Quero separar as matrículas",
+    "ordem": 3
+  },
+  {
+    "id": "corretor-venda-travou-habite-se",
+    "titulo": "Corretor, a venda travou no Habite-se?",
+    "publico": "Corretores",
+    "servico": "Regularização / Habite-se",
+    "imagem": "",
+    "texto": "Venda travada por documentação? A InterCon resolve a regularização do imóvel do seu cliente — Habite-se, CND do INSS e averbação — e você não perde o negócio.",
+    "mensagem_whatsapp": "Olá! Sou corretor, vi no site o anúncio do Habite-se e tenho um imóvel para regularizar.",
+    "botao": "Quero fazer parceria",
+    "ordem": 1
+  },
+  {
+    "id": "corretor-varias-casas-matricula",
+    "titulo": "Tem cliente com várias casas numa só matrícula?",
+    "publico": "Corretores",
+    "servico": "Condomínio e incorporação",
+    "imagem": "",
+    "texto": "Fazemos a instituição e incorporação do condomínio, os quadros da NBR 12.721, a regularização no INSS (CNO e CND) e o registro no Cartório de Imóveis. Cada unidade com sua matrícula, pronta para vender ou financiar.",
+    "mensagem_whatsapp": "Olá! Sou corretor, vi no site o anúncio de condomínio e tenho um cliente com várias casas numa matrícula.",
+    "botao": "Quero fazer parceria",
+    "ordem": 2
+  },
+  {
+    "id": "advogados-suporte-tecnico",
+    "titulo": "Suporte técnico imobiliário para advogados",
+    "publico": "Advogados",
+    "servico": "Todos os serviços",
+    "imagem": "",
+    "texto": "Regularização imobiliária, instituição de condomínio, usucapião, retificação de área e laudos de avaliação (NBR 14.653) com ART para processos, inventários e partilhas. Responsável técnico: Eng. Edgar O. Corrêa, CREA/MS 2546-D.",
+    "mensagem_whatsapp": "Olá! Sou advogado(a), vi no site o anúncio para advogados e preciso de suporte técnico.",
+    "botao": "Falar com o engenheiro",
+    "ordem": 1
+  }
+]
