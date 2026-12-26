@@ -214,6 +214,10 @@
       "imagens": [
         {
           "tipo": "imagem",
+          "src": "assets/anuncios/4/capa-alugado.jpg"
+        },
+        {
+          "tipo": "imagem",
           "src": "assets/anuncios/4/fachada_calcada_meio_fio_final.jpg"
         },
         {
@@ -287,6 +291,10 @@
       "titulo": "Casa 2 Quartos - sem IPTU ",
       "id": "5",
       "imagens": [
+        {
+          "tipo": "imagem",
+          "src": "assets/anuncios/5/capa-alugado.jpg"
+        },
         {
           "tipo": "imagem",
           "src": "assets/anuncios/5/whatsapp-image-2023-05-05-at-15.41.17.jpeg"
