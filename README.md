@@ -67,7 +67,8 @@ Se precisar reconfigurar o domínio no futuro (ex: trocar de registrador ou de h
 | Caminho | Descrição |
 |---|---|
 | `index.html` | Página inicial com a listagem de imóveis |
-| `imovel.html` | Página de detalhe de um imóvel específico |
+| `imovel.html` | Modelo da página de detalhe; também atende os links antigos (`imovel.html?id=4`) |
+| `imovel/{id}/` | Página própria de cada anúncio, gerada por `scripts/build-paginas.js` (não editar à mão) |
 | `admin/` | Painel de administração (Decap CMS) e widgets customizados |
 | `admin/config.yml` | Configuração das coleções e campos do painel |
 | `admin/custom.css` | Estilos customizados do painel |

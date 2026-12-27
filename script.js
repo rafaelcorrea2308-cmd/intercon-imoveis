@@ -126,7 +126,7 @@ function cardTemplate(p) {
         const thumb = (Array.isArray(midiasOrdenadas) && midiasOrdenadas.length && midiasOrdenadas[0].tipo !== 'video') ? midiasOrdenadas[0].src : p.imagem;
         const specs = specsForType(p);
             return `
-            <a class="card" href="imovel.html?id=${p.id}">
+            <a class="card" href="imovel/${p.id}/">
             <div class="photo-wrap">
             ${thumb ? `<img src="${thumb}" alt="Foto da casa em ${p.bairro}" loading="lazy">` : `<div class="no-photo">${ICONS.camera}<span>Sem foto</span></div>`}
             ${(p.finalidade || 'Aluguel') !== 'Obras e serviços' ? `<span class="badge-pill">${p.finalidade || 'Aluguel'}</span>` : ''}
@@ -461,7 +461,9 @@ function locationTemplate(p) {
 async function initDetailPage() {
     initHeaderShareButton();
     const params = new URLSearchParams(window.location.search);
-    const id = params.get('id');
+    // Endereço próprio (/imovel/4/) ou link antigo (imovel.html?id=4)
+    const rota = window.location.pathname.match(/\/imovel\/([\w-]+)\/?(?:index\.html)?$/);
+    const id = rota ? rota[1] : params.get('id');
     const container = document.getElementById('detail-container');
     const crumbTitle = document.getElementById('crumb-title');
 
